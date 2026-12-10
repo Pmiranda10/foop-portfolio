@@ -57,33 +57,35 @@ The program I am proudest of is **School Coop Item (Inheritance)**. It is one of
 
 ### Topic 1: Java Basics
 
-- **What I learned:** [Write what you learned about variables, operators, print format, and user input.]
-- **What was hard, and what helped:** [Mention the exact activity you struggled with and what helped you understand it.]
-- **My best program here:** [Add the actual Java filename](01-Java-Basics)
+* **What I learned:** I learned about variables and data types and how they are used to store different kinds of information in Java.
+* **What was hard, and what helped:** Understanding the different data types and how to use variables correctly was challenging at first. Practicing the activities helped me understand them better.
+* **My best program here:** [Variables and Data Types](01-Java-Basics)
 
 ### Topic 2: Control Structures
 
-- **What I learned:** [Write what you learned about if-else, switch, loops, and nested loops.]
-- **What was hard, and what helped:** [Mention the exact activity you struggled with and what helped you understand it.]
-- **My best program here:** [Add the actual Java filename](02-Control-Structures)
+* **What I learned:** I learned how to use control structures to make decisions and control the flow of a program.
+* **What was hard, and what helped:** Understanding how conditions work was difficult at first, but practicing the activities helped me improve.
+* **My best program here:** [Daily Step Tracker](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 
-- **What I learned:** [Write what you learned about methods and one-dimensional arrays.]
-- **What was hard, and what helped:** [Mention the exact activity you struggled with and what helped you understand it.]
-- **My best program here:** [Add the actual Java filename](03-Methods-and-Arrays)
+* **What I learned:** I learned how methods and arrays help organize code and store multiple values.
+* **What was hard, and what helped:** Understanding how to use methods and arrays together was challenging, but practicing helped me become more familiar with them.
+* **My best program here:** [Grade Classification](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 
-- **What I learned:** [Write what you learned about classes, objects, constructors, and encapsulation.]
-- **What was hard, and what helped:** [Mention the exact activity you struggled with and what helped you understand it.]
-- **My best program here:** [Add the actual Java filename](04-Classes-and-Objects)
+* **What I learned:** I learned how classes and objects work and how they help organize data and behavior in Java.
+* **What was hard, and what helped:** Understanding how to create and use objects was difficult at first, but working on activities helped me understand the concepts.
+* **My best program here:** [School Coop Item](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
 
-- **What I learned:** [Write what you learned about extends, super, and method overriding.]
-- **What was hard, and what helped:** [Mention the exact activity you struggled with and what helped you understand it.]
-- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance)
+* **What I learned:** I learned how inheritance allows one class to get properties and methods from another class.
+* **What was hard, and what helped:** Understanding how inheritance works and how to use it correctly was challenging, but practicing with examples helped me.
+* **My best program here:** [School Coop Item (Inheritance)](05-Inheritance)
+
+
 
 ---
 
